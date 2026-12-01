@@ -283,6 +283,10 @@ p { margin: 0; }
 }
 .project__link--alt { background: transparent; color: var(--c); box-shadow: inset 0 0 0 2px var(--c); }
 .project__link:hover { transform: translateY(-2px); filter: brightness(1.1); }
+.project__private {
+  display: inline-flex; align-items: center; gap: 7px; font-weight: 700; font-size: .85rem;
+  padding: 7px 14px; border-radius: 999px; color: var(--c); box-shadow: inset 0 0 0 2px var(--c);
+}
 
 /* ============ Galería / vista ampliada ============ */
 .project__shot:not(.has-img) img { display: none; }
